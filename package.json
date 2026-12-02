@@ -1,0 +1,12 @@
+{
+  "name": "horarios-canaveral",
+  "private": true,
+  "description": "App Horarios Cañaveral: un solo archivo HTML (build.py lo arma desde src/)",
+  "scripts": { "build": "python3 build.py" },
+  "dependencies": {
+    "jspdf": "2.5.1",
+    "jspdf-autotable": "3.8.2",
+    "exceljs": "4.4.0",
+    "xlsx": "0.18.5"
+  }
+}

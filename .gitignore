@@ -1,0 +1,10 @@
+# Dependencias
+node_modules/
+# Datos personales: NUNCA al repositorio
+copias/
+datos/
+Copia_horarios_*.json
+*.xlsx
+*.xls
+*.csv
+2*.txt
